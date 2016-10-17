@@ -18,7 +18,7 @@ To follow along the tutorial, please:
 Chapters:
 * 00-init
 * 01-game-in-one-file
-* 02-basic-structure
+* 02-folder-structure
 * 03-stars-field
 * 04-hero-ship-flying
 * 05-hero-ship-firing
