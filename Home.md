@@ -25,8 +25,6 @@ Chapters:
 * 06-enemy-ships-flying
 * 07-enemy-ships-firing
 * 08-game._subscriptions
-* 09-collisions
-* 10-scores
-* 11-game-over  
+* 09-collisions-scores-gameOver
 
 [Chapters]: #chapters
