@@ -24,8 +24,9 @@ Chapters:
 * 05-hero-ship-firing
 * 06-enemy-ships-flying
 * 07-enemy-ships-firing
-* 08-collisions
-* 09-scores
-* 10-game-over  
+* 08-game._subscriptions
+* 09-collisions
+* 10-scores
+* 11-game-over  
 
 [Chapters]: #chapters
