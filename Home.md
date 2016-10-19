@@ -1,5 +1,5 @@
 Welcome to RxJS-Space-Shooting!  
-<a href="https://rxjs-space.github.io/rxjs-space-shooting/rxss.html" target="_blank">DEMO</a>  
+#[DEMO](https://rxjs-space.github.io/rxjs-space-shooting/rxss.html){:target="_blank"}  
 To follow along the tutorial, please:
    1. fork the repo to your github account.
    2. `git clone` the forked repor to your local machine.
