@@ -1,5 +1,5 @@
 Welcome to RxJS-Space-Shooting!  
-  
+#[DEMO][]  
 To follow along the tutorial, please:
    1. fork the repo to your github account.
    2. `git clone` the forked repor to your local machine.
@@ -28,3 +28,4 @@ Chapters:
 * 09-collisions-scores-gameOver
 
 [Chapters]: #chapters
+[DEMO]: https://rxjs-space.github.io/rxjs-space-shooting/rxss.html
