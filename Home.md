@@ -3,19 +3,18 @@ Welcome to RxJS-Space-Shooting!
 <a target="_blank" href="https://rxjs-space.github.io/rxjs-space-shooting/rxss.html">DEMO</a>    
 
 To follow along the tutorial, please:
-   1. fork the repo to your github account.
-   2. `git clone` the forked repor to your local machine.
-   3. `npm install` the dependencies.
-   4. to only view the finished codes for a certain chapter, run `git checkout --force <chapter name>`.  
+   1. `git clone` the repo to your local machine.
+   2. `npm install` the dependencies.
+   3. to only view the finished codes for a certain chapter, run `git checkout --force <chapter name>`.  
     For example, `git checkout --force 00-init`, this will show you the finished codes for project initialization.  
     <strong>Warning</strong>: If you write some codes after checking-out a chapter with above command, your work will not be saved, even if you commit your work.  
     For available chapter names, see [Chapters][] at the bottom of this page.  
     Or run `git log --oneline --decorate` on master branch to see all the commits and tags (chapter names).  
-   5. in order to write your own code, please create a new repo by:  
-    5.1. fork the [rxjs-typescript-starter][] repo to your github account.  
-    5.2. `git clone`  
-    5.3. `npm install`  
-    5.4. copy codes from RxJS-Space-Shooting and write your codes and make commits.  
+   4. in order to write your own code, please create a new repo by:  
+    4.1. fork the [rxjs-typescript-starter][] repo to your github account.  
+    4.2. `git clone`  
+    4.3. `npm install`  
+    4.4. copy codes from RxJS-Space-Shooting and write your codes and make commits.  
   
 <a name="chapters"></a>
 Chapters:
