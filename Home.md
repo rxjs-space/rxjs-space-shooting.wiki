@@ -1,7 +1,7 @@
 Welcome to RxJS-Space-Shooting!  
 [RxJS Manual][]  
-[Video Tutorial][]
-[Demo][] 
+[Video Tutorial][]  
+[Demo][]  
 
 To follow along the tutorial, please:
    1. `git clone` the repo to your local machine.
