@@ -1,0 +1,3 @@
+1. Work out the right way to pass data from sub-observables to the main-observable.
+2. Add `sampleTime` at the end of `gameRun$Fac`;
+3. Add `game._changedItem` property, to track which type of item changed, for example `game._changedItem = {type: 'heroMissiles', index: 3}. With this property, we can limit the calculations for test collisions (currently looping over all the flyingObjects, except the starts)
