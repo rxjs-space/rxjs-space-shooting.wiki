@@ -32,3 +32,4 @@ Chapters:
 
 [Chapters]: #chapters
 [RxJS Manual]: http://reactivex.io/rxjs/manual/overview.html
+[rxjs-typescript-starter]: https://github.com/rxjs-space/rxjs-typescript-starter
