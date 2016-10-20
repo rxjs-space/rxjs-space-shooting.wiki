@@ -8,6 +8,7 @@ To follow along the tutorial, please:
    2. `npm install` the dependencies.
    3. to only view the finished codes for a certain chapter, run `git checkout --force <chapter name>`.  
     For example, `git checkout --force 00-init`, this will show you the finished codes for project initialization.  
+    And to return to the latest commit, you may run `git checkout --force master`.  
     <strong>Warning</strong>: If you write some codes after checking-out a chapter with above command, your work will not be saved, even if you commit your work.  
     For available chapter names, see [Chapters][] at the bottom of this page.  
     Or run `git log --oneline --decorate` on master branch to see all the commits and tags (chapter names).  
