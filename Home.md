@@ -7,7 +7,8 @@ To follow along the tutorial, please:
    2. `git clone` the forked repor to your local machine.
    3. `npm install` the dependencies.
    4. to only view the finished codes for a certain chapter, run `git checkout --force <chapter name>`.  
-    See [Chapters][] for available chapter names.   
+    For available chapter names, see [Chapters][] at the bottom of this page.  
+    Or run `git log --oneline --decorate` on master branch to see all the commits and tags (chapter names).
     For example, `git checkout --force 00-init`, this will show you the finished codes for project initialization.  
     <strong>Warning</strong>: If you write some codes after checking-out a chapter with above command, your work will not be saved, even if you commit your work.
    5. in order to write your own code, please create a new repo by:  
