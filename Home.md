@@ -1,6 +1,6 @@
 Welcome to RxJS-Space-Shooting!  
 [RxJS Manual][]  
-[Video Tutorial][]  
+[Video Tutorial for This Repo][]  
 [Demo][]  
 
 To follow along the tutorial, please:
@@ -36,6 +36,6 @@ Chapters:
 
 [Chapters]: #chapters
 [RxJS Manual]: http://reactivex.io/rxjs/manual/overview.html
-[Video Tutorial]: https://www.youtube.com/channel/UCFUiq8mVRXTPPaoIvfsV5ow/playlists
+[Video Tutorial for This Repo]: https://www.youtube.com/channel/UCFUiq8mVRXTPPaoIvfsV5ow/playlists
 [Demo]: https://rxjs-space.github.io/rxjs-space-shooting/rxss.html
 [rxjs-typescript-starter]: https://github.com/rxjs-space/rxjs-typescript-starter
