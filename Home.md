@@ -12,7 +12,7 @@ To follow along the tutorial, please:
     <strong>Warning</strong>: If you write some codes after checking-out a chapter with above command, your work will not be saved, even if you commit your work.  
     For available chapter names, see [Chapters][] at the bottom of this page.  
     Or run `git log --oneline --decorate` on master branch to see all the commits and tags (chapter names).  
-   4. to compare different chapter codes, after `git checkout` a later chapter, run `git reset --soft <earlier chapter>`, and see the difference in VS Code.  
+   4. to compare different chapter codes, after `git checkout` a later chapter, run `git reset --soft <earlier chapter>`, and see the difference in the Git tab of VS Code.  
     For example, after `git checkout --force 02-folder-structure`, run `git reset --soft 01-game-in-one-file`.
    5. in order to write your own code, please create a new repo by:  
     5.1. fork the [rxjs-typescript-starter][] repo to your github account.  
