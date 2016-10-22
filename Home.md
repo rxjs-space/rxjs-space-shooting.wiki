@@ -3,6 +3,12 @@ Welcome to RxJS-Space-Shooting!
 [Video Tutorial for This Repo][]  
 [Demo][]  
 
+!!!  
+In most of the observable execution details of this project, there are mutating operations on the source data.  
+That is not good practice and difficult to test.
+Will try to find a way to fix this (for example, using ImmutableJS. 
+!!!
+
 To follow along the tutorial, please:
    1. `git clone` the repo to your local machine.
    2. `npm install` the dependencies.
