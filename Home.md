@@ -32,7 +32,7 @@ Chapters:
 * 07-enemy-ships-firing
 * 08-game._subscriptions
 * 09-collisions-scores-gameOver
-* 10-a-simple-test
+* 10-two-simple-tests
 
 [Chapters]: #chapters
 [RxJS Manual]: http://reactivex.io/rxjs/manual/overview.html
