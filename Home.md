@@ -6,7 +6,7 @@ Welcome to RxJS-Space-Shooting!
 !!!  
 In most of the observable execution details of this project, there are mutating operations on the source data.  
 That is not good practice and difficult to test.
-Will try to find a way to fix this (for example, using ImmutableJS. 
+Will try to find a way to fix this (for example, using ImmutableJS.  
 !!!
 
 To follow along the tutorial, please:
